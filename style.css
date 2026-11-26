@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding-left: 200px;
+    padding-right: 200px;
+    box-sizing: border-box;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: red;
+    font-size: small;
+}
+ 
+#coollogo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#cool {
+    color: #8b0000;
+}
+
+#logo {
+    color: #f8dbdb;
+}
+
+.heading {
+    background-color: red;
+    padding: 30px;
+    padding-left: 200px;
+    padding-right: 200px;
+    box-sizing: border-box;
+    color: #f8dbdb;
+}
+
+.main {
+    display: flex;
+    gap: 100px;
+    padding-left: 170px;
+    padding-right: 200px;
+    box-sizing: border-box;
+}
+
+.aside {
+    margin: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+    gap: 5px;
+}
+
+h4, h3 {
+    margin-bottom: 10px;
+    color: #8b0000;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: #959595;
+    font-size: medium;
+    
+}
+
+
+.article {
+    display: flex;
+    gap: 10px;
+    color: red;
+    height: 150px;
+    background-color: #f8dbdb;
+    padding-left: 200px;
+    padding-right: 200px;
+    box-sizing: border-box;
+}
+
+h3 {
+    margin-bottom: 30px;
+}
+
+.footer {
+    text-align: center;
+}
